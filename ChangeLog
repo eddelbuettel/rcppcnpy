@@ -1,3 +1,7 @@
+2026-12-28  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Description): Add a note that cnpy needs zlib
+
 2026-03-13  Dirk Eddelbuettel  <edd@debian.org>
 
 	* DESCRIPTION (Version, Date): Release 0.2.15
