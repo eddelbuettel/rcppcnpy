@@ -1,5 +1,7 @@
 2026-12-28  Dirk Eddelbuettel  <edd@debian.org>
 
+	* DESCRIPTION (Version, Date): Roll micro version and date
+
 	* vignettes/rmd/RcppCNPy-intro.Rmd: Moved
 	* vignettes/rmd/UsingReticulate.Rmd: Idem
 	* vignettes/rmd/RcppCNPy.bib: Idem
