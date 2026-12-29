@@ -7,9 +7,9 @@ rmdvignettes := 	$(rmdsources:.Rmd=.pdf)
 %.pdf:			%.Rmd
 			Rscript -e 'rmarkdown::render("$<")'
 			Rscript -e 'tools::compactPDF("$@", gs_quality="ebook")'
-			cp -vax $@ ../pdf
+			cp -vax $@ ..
 
 all:			${rmdvignettes}
 
 clean:
-			@rm -rf *.aux *.log *.out *.toc *.tex *.pdf
+			@rm -rf *.aux *.log *.out *.toc *.tex *.pdf pinp.cls jss.bst

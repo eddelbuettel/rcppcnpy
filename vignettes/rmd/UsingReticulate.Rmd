@@ -69,12 +69,12 @@ scope of this note but described in the reticulate documentation) use Python
 to read \pkg{NumPy} data via \pkg{reticulate}.  
 
 ```{r prep, include=FALSE, eval=TRUE}
-file.copy("../tests/fmat.npy", ".")  
-file.copy("../tests/fmat.npy.gz", ".")  
-file.copy("../tests/fvec.npy", ".")  
-file.copy("../tests/imat.npy", ".")  
-file.copy("../tests/ivec.npy", ".")  
-file.copy("../tests/arr.npy", ".")  
+file.copy("../../tests/fmat.npy", ".")  
+file.copy("../../tests/fmat.npy.gz", ".")  
+file.copy("../../tests/fvec.npy", ".")  
+file.copy("../../tests/imat.npy", ".")  
+file.copy("../../tests/ivec.npy", ".")  
+file.copy("../../tests/arr.npy", ".")  
 ```
 
 This short note reproduces all the examples in the primary \pkg{RcppCNPy}

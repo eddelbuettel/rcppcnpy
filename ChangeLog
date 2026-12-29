@@ -1,5 +1,16 @@
 2026-12-28  Dirk Eddelbuettel  <edd@debian.org>
 
+	* vignettes/rmd/RcppCNPy-intro.Rmd: Moved
+	* vignettes/rmd/UsingReticulate.Rmd: Idem
+	* vignettes/rmd/RcppCNPy.bib: Idem
+	* vignettes/rmd/Makefile: Added to ensure proper bibtex processing
+	* vignettes/RcppCNPy-intro.pdf: Use precompiled pdf
+	* vignettes/UsingReticulate.pdf: Idem
+	* vignettes/RcppCNPy-intro.pdf.asis: Added
+	* vignettes/UsingReticulate.pdf.asis: Idem
+	* DESCRIPTION (VignetteBuilder): Added Rcpp
+	* .Rbuildignore: Exclude vignettes/rmd
+
 	* DESCRIPTION (Description): Add a note that cnpy needs zlib
 
 2026-03-13  Dirk Eddelbuettel  <edd@debian.org>
